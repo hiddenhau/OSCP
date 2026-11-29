@@ -1,0 +1,24 @@
+# Local lab artifacts; publish only sanitized documentation
+/labs/
+/evidence/
+/loot/
+/logs/
+/private/
+/transfers/
+.env
+.env.*
+!.env.example
+*.ovpn
+*.pem
+*.key
+*.pfx
+*.p12
+*.ccache
+*.kirbi
+*.kdbx
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
