@@ -10,6 +10,8 @@ Bản Markdown được chuyển từ bản tổng hợp Notion ngày **2026-11-
 | [Flow 2026 OSCP](https://app.notion.com/p/3aefc7553bcc80b2b828d6b5d6edfd1b) | Trục workflow, câu hỏi enumeration, vòng lặp sau khi có quyền |
 | [OSCP-2026-Resource](https://app.notion.com/p/38ffc7553bcc801f8c3cd93231135ebc) | Cheatsheet lớp, nhóm bài học web/Windows/Linux/pivot và tài nguyên |
 
+Bản rà soát mở rộng phục hồi các nhánh bị rút gọn và bổ sung lệnh kiểm tra; xem [coverage map và danh sách sửa lỗi](12-source-audit.md). Các phần command được bổ sung từ tham chiếu primary được phân biệt với nội dung ghi chú lớp.
+
 **Đã hợp nhất:** checklist trùng giữa ba nguồn; AD workstation/server/DC dùng một vòng lặp; file transfer/shell và tunneling gom theo nhu cầu.
 
 **Đã bỏ khỏi bản tra cứu:** log lặp, banner/output dài, mục trống, “New page”, prompt tạo video, thông tin hành chính lớp, file `file://` chỉ tồn tại trên máy giảng viên, credential/hash/key và tài khoản/IP cụ thể của từng bài. Bản gốc vẫn là nơi đối chiếu chi tiết lab.
@@ -31,4 +33,4 @@ Các link slide/repository này được giữ để tra lại từ nguồn; ch�
 
 ---
 
-[← 10 · Bằng chứng, ôn thi và cách ghi note](10-evidence-exam.md) · [Mục lục →](../README.md)
+[← 10 · Bằng chứng, ôn thi và cách ghi note](10-evidence-exam.md) · [12 · Đối chiếu nguồn →](12-source-audit.md)

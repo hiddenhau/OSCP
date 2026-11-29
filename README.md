@@ -2,7 +2,7 @@
 
 Tài liệu tiếng Việt để học PEN-200 và thực hành OSCP: **dấu hiệu → điều kiện → bước kiểm tra → kết quả cần có**.
 
-Biên tập và đối chiếu nguồn ngày **2026-11-29**. Các lệnh là mẫu tham khảo, chưa được chạy kiểm chứng trong lab đích. Phạm vi sử dụng: lab được phép, hệ thống sở hữu hoặc engagement có ủy quyền.
+Biên tập và đối chiếu nguồn ngày **2026-11-29**. Các lệnh có ghi môi trường và điều kiện áp dụng; đã rà soát cú pháp tài liệu, chưa được chạy kiểm chứng trong lab đích. Phạm vi sử dụng: lab được phép, hệ thống sở hữu hoặc engagement có ủy quyền.
 
 ## Tôi đang ở đâu?
 
@@ -44,6 +44,8 @@ Xác thực = bạn là ai; phân quyền = bạn được làm gì; local admin
 ## Tài liệu và mẫu ghi chú
 
 - [Nguồn và phạm vi biên tập](docs/11-sources.md).
+- [Bảng đối chiếu ba nguồn và sửa lỗi](docs/12-source-audit.md).
+- [Passwords & credentials](docs/13-passwords-credentials.md): hash, vault, wordlist và xác minh có kiểm soát.
 - [Mẫu ghi chú từng máy lab](templates/host-notes.md): sao chép khi bắt đầu một máy mới.
 - Tìm nhanh: dùng **Go to file** hoặc tìm nội dung trong repository bằng từ khóa kỹ thuật, ví dụ `SUID`, `WriteDACL`, `SNI`, `xp_cmdshell`.
 
